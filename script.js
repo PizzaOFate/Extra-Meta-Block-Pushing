@@ -4,7 +4,7 @@ const SPLASH = [
     "Egg is coming in the next update.",
     "We are not responsible for the loss of time.",
     "Why is reality ven made from fabric? Choose something more durable next time.",
-    "Did you know that this game first exsisted somewhere else? That one contained over 120 different splash texts!",
+    "Did you know that this game first exsisted somewhere else? It contained over 120 different splash texts!",
     "Sorry to box in.",
     "The term 'meta' has lost all meaning, thanks Elon.",
     "If you get confused it's your fault.",
