@@ -16,6 +16,7 @@ header {
     margin: auto;
     max-width: 80%;
     max-height: 200px;
+    display: flex;
 }
 
 header h1 {
