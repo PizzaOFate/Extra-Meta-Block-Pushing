@@ -14,6 +14,8 @@ header {
     width:fit-content;
     padding: 5px 5%;
     margin: auto;
+    max-width: 80%;
+    max-height: 200px;
 }
 
 header h1 {
