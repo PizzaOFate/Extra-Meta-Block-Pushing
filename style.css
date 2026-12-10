@@ -8,10 +8,11 @@ body {
     text-align: center;
 }
 
-header, full , .tab, tabholder{
+header, full, grid {
     border-width: 5px;
     border-style: solid;
     border-color: white;
+    
 }
 
 header {
@@ -33,21 +34,21 @@ header p {
     font-size: 15px;
     color: yellow;
     font-weight: bold;
-    margin: auto;
+    
     padding: 0 10px;
 }
 
 full {
     min-height: 400px;
-    width: 90%;
+    width: 95%;
+    display:block;
     margin: auto;
+    margin-top:20px;
 }
 
-tabholder {
-    height:20px;
-}
-.tab {
-    height:100%;
-    font-size:10px;
-    width:20%;
+grid {
+    display: flex;
+    width: 95%;
+    height: 95%;
+    margin: auto;
 }
