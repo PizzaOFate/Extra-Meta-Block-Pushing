@@ -39,6 +39,7 @@ header p {
 full {
     min-height: 400px;
     width: 90%;
+    margin: auto;
 }
 
 tabholder {
@@ -47,4 +48,5 @@ tabholder {
 .tab {
     height:100%;
     font-size:10px;
+    width:20%;
 }
