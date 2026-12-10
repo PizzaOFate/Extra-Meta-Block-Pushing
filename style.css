@@ -1,0 +1,12 @@
+body {
+    background-color: black;
+    margin: auto;
+    color: white;
+}
+
+header {
+    border-width: 5px;
+    border-style: solid;
+    border-color: white;
+    width: 90%;
+}
