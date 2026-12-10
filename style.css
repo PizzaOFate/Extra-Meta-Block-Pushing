@@ -7,10 +7,13 @@ body {
     font-family:'Times New Roman', Times, serif;
 }
 
-header {
+header, full , .tab, tabholder{
     border-width: 5px;
     border-style: solid;
     border-color: white;
+}
+
+header {
     width:fit-content;
     padding: 5px 5%;
     margin: auto;
@@ -31,4 +34,17 @@ header p {
     font-weight: bold;
     margin: auto;
     padding: 0 10px;
+}
+
+full {
+    min-height: 400px;
+    width: 90%;
+}
+
+tabholder {
+    height:20px;
+}
+.tab {
+    height:100%;
+    font-size:10px;
 }
