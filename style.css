@@ -22,7 +22,7 @@ header {
 header h1 {
     font-size: 50px;
     margin: auto;
-    padding: 0 5px;
+    padding: 0 10px;
 }
 
 header p {
@@ -30,4 +30,5 @@ header p {
     color: yellow;
     font-weight: bold;
     margin: auto;
+    padding: 0 10px;
 }
